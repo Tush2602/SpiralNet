@@ -32,11 +32,3 @@ def plot_boundary_net(net, X, y, ax=None, title=""):
     ax.set_ylim(-1.2, 1.2)
     ax.set_aspect("equal")
     ax.set_title(title)
-
-
-def plot_loss_curves(loss_net, loss_log, save_path=None):
-    """Loss of SpiralNet vs the logistic-regression baseline, on a log scale."""
-    plt.figure(figsize=(8, 5))
-    plt.plot(loss_net, label="SpiralNet")
-
-

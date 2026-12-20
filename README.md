@@ -232,7 +232,7 @@ cd spiralnet
 pip install -r requirements.txt
 
 python gradcheck.py     # 1. verify backprop (both tasks)
-python train.py         # 2. train on spirals, saves boundaries.png and loss.png
+python train.py         # 2. train on spirals, saves boundaries.png
 python experiments.py   # 3. learning-rate / width / init sweeps
 python regression.py    # 4. noisy-sine regression, saves regression.png
 ```
